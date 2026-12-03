@@ -95,7 +95,31 @@
         </div>
     </div>
 
+    <main class="container">
+        <div class="my-4">
+            <label for="searchBox" class="form-label fs-4xl">Search</label>
+            <input type="search" id="searchBox" class="form-control" placeholder="Type to search">
+        </div>
 
+        <div class="d-flex gap-2 mb-3" id="filters">
+            <button type="button" class="btn-solid theme-secondary filter-btn is-active" data-category="All"
+                aria-pressed="true">All</button>
+            <button type="button" class="btn-solid theme-secondary filter-btn" data-category="Pets"
+                aria-pressed="false">Pets</button>
+            <button type="button" class="btn-solid theme-secondary filter-btn" data-category="Food"
+                aria-pressed="false">Food</button>
+            <button type="button" class="btn-solid theme-secondary filter-btn" data-category="Music"
+                aria-pressed="false">Music</button>
+            <button type="button" class="btn-solid theme-secondary filter-btn" data-category="Movie"
+                aria-pressed="false">Movie</button>
+        </div>
+
+        <p id="count" role="status" aria-live="polite"></p>
+        <p>Saved: <span id="savedCount">0</span></p>
+
+        <div class="row g-4" id="tourList"></div>
+
+    </main>
 
 
 
