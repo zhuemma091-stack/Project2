@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/contact.js" defer></script>
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+
+    <nav class="navbar md:navbar-expand bg-1">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">PhotoGrapher</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+                aria-controls="navbarDrawer" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="detail.html">Detail</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </dialog>
+
+            <button type="button" id="themeBtn" class="d-flex btn-subtle theme-secondary" aria-pressed="false">Dark
+                mode</button>
+
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <form id="contactForm" style="max-width: 100%" novalidate>
+            <div class="form-field mb-3">
+                <label for="firstName" class="form-label">First name</label>
+                <input type="text" class="form-control" id="firstName" required aria-describedby="firstNameFeedback">
+                <div id="firstNameFeedback" class="invalid-feedback"></div>
+            </div>
+            <div class="form-field mb-3">
+                <label for="lastName" class="form-label">Last name</label>
+                <input type="text" class="form-control" id="lastName" required aria-describedby="lastNameFeedback">
+                <div id="lastNameFeedback" class="invalid-feedback"></div>
+            </div>
+            <div class="form-field mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required aria-describedby="emailFeedback">
+                <div id="emailFeedback" class="invalid-feedback"></div>
+            </div>
+
+            <div class="form-field">
+                <label for="topic" class="form-label">Topic</label>
+                <select class="form-control" id="topic" required required aria-describedby="topicFeedback">
+                    <option selected>Choose one…</option>
+                    <option value="1">Pet</option>
+                    <option value="2">Food</option>
+                    <option value="3">Music</option>
+                    <option value="3">Movie</option>
+                </select>
+                <div id="topicFeedback" class="invalid-feedback"></div>
+
+            </div>
+
+            <div class="form-field mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="4" required minlength="10"
+                    aria-describedby="messageFeedback"></textarea>
+                <span id="counter"></span>
+                <div id="messageFeedback" class="invalid-feedback"></div>
+
+            </div>
+
+
+
+            <div class="form-field mb-3">
+                <input type="checkbox" id="consent" class="check" required aria-describedby="consentFeedback">
+                <label for="consent">I agree to be contacted</label>
+                <div id="consentFeedback" class="invalid-feedback"></div>
+            </div>
+            <button type="submit" class="btn-solid theme-primary">Send</button>
+        </form>
+
+        <!-- JavaScript shows the confirmation message here -->
+        <div id="confirmBox" class="d-none mt-4" role="status"></div>
+
+    </main>
+
+    <footer class="footer bg-1">
+        <section class="footer-brand d-flex flex-column">
+            <a class="" href="#">PhotoGrapher</a>
+            <a class="" href="#">Home</a>
+            <a class="" href="#">Detail</a>
+            <a class="" href="#">Contact</a>
+
+        </section>
+
+        <section class="footer-slogon">
+            <p class="footer-slogon">We collect light for quiet moments.
+            </p>
+            <p class="footer-slogon">Every frame holds a second no one else gets.</p>
+            <p class="footer-slogon">Shoot the glow no tutorial tells you to.</p>
+            <p class="footer-slogon">Your unplanned shots belong here.</p>
+            <p class="footer-slogon">Save the world one soft flash.</p>
+
+
+        </section>
+
+        <a class="footer-email" href="#">zhuemma091@gmail.com</a>
+
+    </footer>
+
+
+</body>
+
+</html>

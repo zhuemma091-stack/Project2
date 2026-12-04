@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/detail.js" defer></script>
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <title>PhotoGrapher</title>
+
+</head>
+
+<body>
+
+    <nav class="navbar md:navbar-expand bg-1">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">PhotoGrapher</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+                aria-controls="navbarDrawer" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="detail.html">Detail</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </dialog>
+
+            <button type="button" id="themeBtn" class="d-flex btn-subtle theme-secondary" aria-pressed="false">Dark
+                mode</button>
+
+        </div>
+    </nav>
+
+
+
+
+    <main class="main container">
+
+        <div class="">
+            <p class="overview-text text-xl text-center fw-bold">Welcome to PhotoGrapher</p>
+            <p class="subtle-text text-lg text-center">‌Here is the online sanctuary for every collector of light and
+                shadow.‌
+
+                ‌We believe that every press of the shutter is not a simple copy of reality, but a private conversation
+                between you and one particular second of the world.‌ It might be the mottled shadows cast by the old
+                plane trees at the alley's mouth in the dusk, the fleeting glints of gold on the crests of waves by the
+                sea, or the soft expression that flashes across a stranger's face on a late-night street — all these
+                fragments, so brief in daily life</p>
+        </div>
+        <div class="row">
+            <div class="main-content md:col-8">
+
+                <button type="button" class="btn-subtle btn-sm theme-secondary mb-3" id="btnAccordionToggleAll"
+                    aria-expanded="false">Expand all</button>
+                <div class="accordion accordion-gap" id="accordionExpandCollapse">
+
+
+                    <details class="accordion-item" name="accordionExpandCollapse" open>
+                        <summary class="accordion-header">
+                            ‌Community
+                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m2 5 6 6 6-6" />
+                            </svg>
+                        </summary>
+                        <div class="accordion-body">
+                            This is where every light chaser stops to share their unpolished shots, half-finished photo
+                            stories, and the little unexpected moments no tutorial would ever teach you. You don’t need
+                            perfect post-processing or expensive gear to post here
+                        </div>
+                    </details>
+                    <details class="accordion-item" name="accordionExpandCollapse">
+                        <summary class="accordion-header">
+                            ‌Exhibitions
+                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m2 5 6 6 6-6" />
+                            </svg>
+                        </summary>
+                        <div class="accordion-body">
+                            We run themed online showcases that move far beyond standard “perfect photo” curation. Each
+                            collection wraps around a single quiet idea: rain-streaked window views, late-night city
+                            empty frames, expired-film color accidents, or the quiet light that only shows up 20 minutes
+                            before sunrise. Every entry gets its own small story space, so visitors don’t just see an
+                            image — they feel the exact mood you held when you pressed the shutter.
+                        </div>
+                    </details>
+                    <details class="accordion-item" name="accordionExpandCollapse">
+                        <summary class="accordion-header">
+                            ‌Offline Gatherings
+                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m2 5 6 6 6-6" />
+                            </svg>
+                        </summary>
+                        <div class="accordion-body">
+                            These are low-key, no-obligation meetups built for people who would rather walk and shoot
+                            than stand around talking about camera specs. You might end up wandering an old waterfront
+                            district at blue hour, waiting together for the right light on quiet alley walls, or sitting
+                            in a shared space afterward laying prints out on a table to trade notes. They are not
+                            workshops, not competitions, just groups of people who want to chase the same light at the
+                            same time.
+                        </div>
+                    </details>
+
+                    <details class="accordion-item" name="accordionExpandCollapse">
+                        <summary class="accordion-header">
+                            ‌Creator Space
+                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m2 5 6 6 6-6" />
+                            </svg>
+                        </summary>
+                        <div class="accordion-body">
+                            This is your quiet corner to unpack the side of photography no one usually posts about. You
+                            can draft your shooting notes, upload raw outtakes you almost deleted, test small
+                            experimental editing ideas, or build a slow-growing personal archive that no algorithm will
+                            rush. It’s made for the process as much as the final shot, so you can trace exactly how your
+                            eye for light, shadow and small moments has changed over time.
+                        </div>
+                    </details>
+                </div>
+            </div>
+            <div class="side-bar md:col-4">
+
+                <div class="card" style="width: 100%; margin-bottom: 10px;">
+                    <div class="card-header">
+                        Featured
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">An item</li>
+                        <li class="list-group-item">A second item</li>
+                        <li class="list-group-item">A third item</li>
+                    </ul>
+                </div>
+                <div class="side-bar-grid-container">
+                    <div class="card card-body c1 theme-secondary theme-contract">
+                        This is some text within a card body. 1
+                    </div>
+                    <div class="card card-body c2">
+                        This is some text within a card body. 2
+                    </div>
+                    <div class="card card-body c3">
+                        This is some text within a card body. 3
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="footer bg-1">
+        <section class="footer-brand d-flex flex-column">
+            <a class="" href="#">PhotoGrapher</a>
+            <a class="" href="#">Home</a>
+            <a class="" href="#">Detail</a>
+            <a class="" href="#">Contact</a>
+
+        </section>
+
+        <section class="footer-slogon">
+            <p class="footer-slogon">We collect light for quiet moments.
+            </p>
+            <p class="footer-slogon">Every frame holds a second no one else gets.</p>
+            <p class="footer-slogon">Shoot the glow no tutorial tells you to.</p>
+            <p class="footer-slogon">Your unplanned shots belong here.</p>
+            <p class="footer-slogon">Save the world one soft flash.</p>
+
+
+        </section>
+
+        <a class="footer-email" href="#">zhuemma091@gmail.com</a>
+
+    </footer>
+
+</body>
+
+</html>
